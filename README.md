@@ -49,3 +49,5 @@ Tavallinen HTML/CSS/JavaScript, ei ulkoisia CDN-riippuvuuksia eikä asennettavia
 Versio 1.0: pisteytyksen automaattiset tarkistukset, selaimessa kokeen aloitus, tarkastukset, lavalaskurit, oman virheen syötevalidointi, vahvistaminen ja PDF-lataus. PDF:n teksti ja ulkoasu tarkastettu. Sovellus avautui ja aiemmat kokeet säilyivät myös esikatselupalvelimen pysäyttämisen jälkeen. Varsinainen Samsung A55/A15- ja tablettilaitetestaus tehdään käytössä.
 
 Versio 2.0: automaattiset tarkistukset kaikille kouluttajien pistearvoille ja valintaväleille, 100/105 pisteen rajoille, kahden koneen asetuksille ja varmuuskopioille sekä vanhojen suoritusten säilymiselle. Selaimessa kokeiltu kahden koneen tarkastukset, 35 ja 15 pisteen erilliset kirjaukset, diagonaalin 50 pisteen osuma, hyväksytty 100 pisteen tulos ja PDF-lataus. PDF:stä tarkastettu koneiden nimet, konekohtaiset tarkastukset, valitut pisteet, sivutus ja rajan sanamuoto.
+
+Versio 2.0.1: hyllyosumat ja muiden hyllyosien säädettävät pisteet näytetään myös pelkän lavansiirtovaunun kokeessa. Vain varsinainen hyllystötyöskentely piilotetaan koneelta, jolla ei tehdä hyllytyksiä.

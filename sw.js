@@ -1,6 +1,6 @@
 'use strict';
 const PREFIX='trukkikoe-'+encodeURIComponent(self.registration.scope)+'-';
-const CACHE=PREFIX+'1.0.0';
+const CACHE=PREFIX+'1.0.1';
 const FILES=['./','./index.html','./manifest.webmanifest','./src/style.css','./src/core.js','./src/app.js','./src/pdf.js','./src/pdf-lib.min.js','./src/fonts.js','./src/pwa.js','./icons/icon.svg','./icons/icon-192.png','./icons/icon-512.png'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES))));
 // Updates wait until all app windows close; an exam is never forcibly reloaded.
